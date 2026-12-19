@@ -9,7 +9,7 @@ group :tests do
   if ENV['OPENVOX_VERSION'] == '~> 9.0' or ENV['OPENVOX_VERSION'].nil?
     gem 'voxpupuli-test', '~> 15.0.0'
   else
-    gem 'voxpupuli-test', '~> 14.0.0'
+    gem 'voxpupuli-test', '~> 15.0.0'
   end
   # Brings metadata2gha for CI
   gem 'puppet_metadata', '< 7.0'
