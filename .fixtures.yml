@@ -3,5 +3,8 @@ fixtures:
   forge_modules:
     "stdlib":
       repo: "puppetlabs/stdlib"
+  # This simply creates a space that won't get removed after tests are run. We
+  # can place files in that fixture module if we want to test loading a custom
+  # template using parameters for changing config templates.
   symlinks:
     mymodule: "spec/fixtures/modules/testmodule"
